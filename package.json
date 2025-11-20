@@ -1,11 +1,14 @@
 {
-  "name": "mcp-js-server",
+  "name": "@iflow-mcp/mcp-js-server",
   "author":  "davlgd",
   "license": "Apache-2.0",
   "repository": "github:davlgd/mcp-js-server",
   "keywords": [ "javascript", "mcp", "server", "stdio" ],
-  "description": "",
+  "description": "MCP JavaScript SDK for building Model Context Protocol servers",
   "version": "0.1.4",
   "main": "server.js",
-  "type": "module"
+  "type": "module",
+  "bin": {
+    "mcp-js-server": "./server.js"
+  }
 }

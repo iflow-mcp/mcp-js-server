@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { logRPC } from './src/logging.js';
 import { fetchResource } from './src/utils.js';
 import { ResponseFormats } from './src/response-formats.js';
